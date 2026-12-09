@@ -109,7 +109,7 @@ Hiring intelligence that ranks candidates and explains *why*.
  
 `Python` `FastAPI` `Streamlit` `Docker`
  
-[**→ View repo**](https://github.com/Rdvprasad36/TalentIQ-AI)
+[**→ View repo**](https://github.com/Rdvprasad36/TalentAI-IQ)
  
 </td>
 <td width="50%" valign="top">
@@ -125,7 +125,7 @@ Fill forms by speaking in Telugu.
  
 `TypeScript` `Prisma` `Speech APIs`
  
-[**→ View repo**](https://github.com/Rdvprasad36/Bolo-Form)
+[**→ View repo**](https://github.com/Rdvprasad36/BoloForm)
  
 </td>
 </tr>
