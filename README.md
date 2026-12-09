@@ -130,8 +130,7 @@ Fill forms by speaking in Telugu.
 </td>
 </tr>
 </table>
- 
-> 🔧 *Edit the repo links above to match your exact repository names.*
+
  
 <img src="./assets/divider.svg" width="100%"/>
  
